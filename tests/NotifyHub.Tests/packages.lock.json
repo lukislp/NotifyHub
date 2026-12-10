@@ -61,10 +61,10 @@
       },
       "MailKit": {
         "type": "Transitive",
-        "resolved": "5.0.0",
-        "contentHash": "PG6hnsklTzd/iK9A6j03OxDOas9mh8zOBkbPzcsLmFOODE8Hw3HTy7HAKiJvVHXNpKc3/KMVG/4QvOAKCBbGhA==",
+        "resolved": "5.1.0",
+        "contentHash": "EVNa5o5IB4LPKwmPnLHxyxpjtNHth4vgFrVhS5O9CWLvgB7+ueDToN71isgapOfqQO8GOBYiaHzjcPLO6S6eTw==",
         "dependencies": {
-          "MimeKit.Core": "5.0.0"
+          "MimeKit.Core": "5.1.0"
         }
       },
       "Microsoft.CodeCoverage": {
@@ -202,8 +202,8 @@
       },
       "MimeKit.Core": {
         "type": "Transitive",
-        "resolved": "5.0.0",
-        "contentHash": "0RLaVyex/BjUGqiw9xtGwzyCMaBcsu33Rth61bDCeVeQaaQK7tjcy4TA+nHKTqwUdp4OGd+gnhuq2fuR+c20qA=="
+        "resolved": "5.1.0",
+        "contentHash": "iL8Sf6xj6+0Zs0HiBHWhmmjufTKuthcn3HLj9PNLBOT7GjO7HKPAPuPk30EzakNYi0g1sCLSU36l2AT79V7hQg=="
       },
       "System.Security.Cryptography.Pkcs": {
         "type": "Transitive",
@@ -253,7 +253,7 @@
       "notifyhub": {
         "type": "Project",
         "dependencies": {
-          "MailKit": "[5.0.0, )",
+          "MailKit": "[5.1.0, )",
           "Microsoft.Extensions.DependencyInjection.Abstractions": "[10.0.16, )",
           "Microsoft.Extensions.Http": "[10.0.16, )",
           "Microsoft.Extensions.Logging.Abstractions": "[10.0.16, )",
@@ -327,10 +327,10 @@
       },
       "MailKit": {
         "type": "Transitive",
-        "resolved": "5.0.0",
-        "contentHash": "PG6hnsklTzd/iK9A6j03OxDOas9mh8zOBkbPzcsLmFOODE8Hw3HTy7HAKiJvVHXNpKc3/KMVG/4QvOAKCBbGhA==",
+        "resolved": "5.1.0",
+        "contentHash": "EVNa5o5IB4LPKwmPnLHxyxpjtNHth4vgFrVhS5O9CWLvgB7+ueDToN71isgapOfqQO8GOBYiaHzjcPLO6S6eTw==",
         "dependencies": {
-          "MimeKit.Core": "5.0.0",
+          "MimeKit.Core": "5.1.0",
           "System.Formats.Asn1": "10.0.0"
         }
       },
@@ -479,8 +479,8 @@
       },
       "MimeKit.Core": {
         "type": "Transitive",
-        "resolved": "5.0.0",
-        "contentHash": "0RLaVyex/BjUGqiw9xtGwzyCMaBcsu33Rth61bDCeVeQaaQK7tjcy4TA+nHKTqwUdp4OGd+gnhuq2fuR+c20qA=="
+        "resolved": "5.1.0",
+        "contentHash": "iL8Sf6xj6+0Zs0HiBHWhmmjufTKuthcn3HLj9PNLBOT7GjO7HKPAPuPk30EzakNYi0g1sCLSU36l2AT79V7hQg=="
       },
       "System.Diagnostics.DiagnosticSource": {
         "type": "Transitive",
@@ -544,7 +544,7 @@
       "notifyhub": {
         "type": "Project",
         "dependencies": {
-          "MailKit": "[5.0.0, )",
+          "MailKit": "[5.1.0, )",
           "Microsoft.Extensions.DependencyInjection.Abstractions": "[10.0.16, )",
           "Microsoft.Extensions.Http": "[10.0.16, )",
           "Microsoft.Extensions.Logging.Abstractions": "[10.0.16, )",
